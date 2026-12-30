@@ -1,0 +1,134 @@
+[
+  {
+    "case": "official_5_2_2_42.csv",
+    "author_cpu_median": 0.002054,
+    "new_verified_cpu_median": 0.0014531570000002603,
+    "speedup": 1.4134742495130477,
+    "author_revenue": 1.465661494789409,
+    "new_revenue": 1.4656614947894089,
+    "author_wall": 0.001252016,
+    "new_verified_wall": 0.0014507849998608435,
+    "same_language_gate_speedup": 6.135761237987122
+  },
+  {
+    "case": "official_10_5_2_42.csv",
+    "author_cpu_median": 0.035898,
+    "new_verified_cpu_median": 0.0067096749999997485,
+    "speedup": 5.350184621461001,
+    "author_revenue": 5.467526274358828,
+    "new_revenue": 5.573162609465801,
+    "author_wall": 0.04012877,
+    "new_verified_wall": 0.006707651999931841,
+    "same_language_gate_speedup": 1.2276902592558785
+  },
+  {
+    "case": "official_20_5_2_42.csv",
+    "author_cpu_median": 0.08252,
+    "new_verified_cpu_median": 0.010865725000000381,
+    "speedup": 7.594523145026871,
+    "author_revenue": 10.412594634132827,
+    "new_revenue": 10.412594634132827,
+    "author_wall": 0.082510256,
+    "new_verified_wall": 0.011169121999955678,
+    "same_language_gate_speedup": 1.3199119450983277
+  },
+  {
+    "case": "official_50_5_2_42.csv",
+    "author_cpu_median": 0.303893,
+    "new_verified_cpu_median": 0.03058725600000045,
+    "speedup": 9.93528154339819,
+    "author_revenue": 26.772816556054636,
+    "new_revenue": 26.813950966876867,
+    "author_wall": 0.303870796,
+    "new_verified_wall": 0.030906023999932586,
+    "same_language_gate_speedup": 2.1002992268364373
+  },
+  {
+    "case": "official_50_5_2_619.csv",
+    "author_cpu_median": 0.464726,
+    "new_verified_cpu_median": 0.02777156200000075,
+    "speedup": 16.73388050697283,
+    "author_revenue": 27.471719507819863,
+    "new_revenue": 27.47171950781986,
+    "author_wall": 0.464965931,
+    "new_verified_wall": 0.027766428999939308,
+    "same_language_gate_speedup": 2.30790881448168
+  },
+  {
+    "case": "official_10_2_3_41.csv",
+    "author_cpu_median": 0.010112,
+    "new_verified_cpu_median": 0.008014307999999915,
+    "speedup": 1.2617433719792286,
+    "author_revenue": 4.740784677606276,
+    "new_revenue": 4.740784677606276,
+    "author_wall": 0.011572893,
+    "new_verified_wall": 0.008012559999997393,
+    "same_language_gate_speedup": 0.6035242444212157
+  },
+  {
+    "case": "official_20_2_3_42.csv",
+    "author_cpu_median": 0.042581,
+    "new_verified_cpu_median": 0.009868308000000603,
+    "speedup": 4.314924098436875,
+    "author_revenue": 11.727364195781016,
+    "new_revenue": 11.824815220832008,
+    "author_wall": 0.051753374,
+    "new_verified_wall": 0.009865058000059435,
+    "same_language_gate_speedup": 2.048548579709369
+  },
+  {
+    "case": "official_50_5_4_619.csv",
+    "author_cpu_median": 3.805115,
+    "new_verified_cpu_median": 0.275558717,
+    "speedup": 13.808726653346987,
+    "author_revenue": 27.262852548619474,
+    "new_revenue": 27.274695585226663,
+    "author_wall": 4.299534443,
+    "new_verified_wall": 0.3100981180000417,
+    "same_language_gate_speedup": 2.7577743982263723
+  },
+  {
+    "case": "official_50_10_4_42.csv",
+    "author_cpu_median": 10.746259,
+    "new_verified_cpu_median": 0.5840547000000011,
+    "speedup": 18.399405055725055,
+    "author_revenue": 27.326828370241117,
+    "new_revenue": 27.362114278021647,
+    "author_wall": 11.304581232,
+    "new_verified_wall": 0.6561484900000778,
+    "same_language_gate_speedup": 5.7441498963069355
+  },
+  {
+    "case": "extension_50_5_5_877.csv",
+    "author_cpu_median": 6.162963,
+    "new_verified_cpu_median": 0.5407821580000007,
+    "speedup": 11.396387452560875,
+    "author_revenue": 27.236367133347535,
+    "new_revenue": 27.257695278127347,
+    "author_wall": 6.334440258,
+    "new_verified_wall": 0.6072356419999778,
+    "same_language_gate_speedup": 3.064045993442385
+  },
+  {
+    "case": "extension_20_5_6_876.csv",
+    "author_cpu_median": 4.773057,
+    "new_verified_cpu_median": 0.2988937019999991,
+    "speedup": 15.969078532139878,
+    "author_revenue": 10.709204147814477,
+    "new_revenue": 10.721500825432008,
+    "author_wall": 4.791545013,
+    "new_verified_wall": 0.33667940800000906,
+    "same_language_gate_speedup": 1.7732485456012494
+  },
+  {
+    "case": "official_50_25_2_619.csv",
+    "author_cpu_median": 5.581269,
+    "new_verified_cpu_median": 0.13717309200000116,
+    "speedup": 40.687782994641196,
+    "author_revenue": 26.871146259659863,
+    "new_revenue": 26.951473099014674,
+    "author_wall": 5.589249527,
+    "new_verified_wall": 0.15070941800013316,
+    "same_language_gate_speedup": 9.416985316767175
+  }
+]

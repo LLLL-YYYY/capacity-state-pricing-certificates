@@ -1,0 +1,72 @@
+[
+  {
+    "case": "official_5_2_2_42.csv",
+    "author_cpu_median": 0.000786,
+    "new_cpu_median": 0.010704216999999794,
+    "speedup": 0.07342900466236953,
+    "author_revenue": 1.465661494789409,
+    "new_revenue": 1.465661494789409,
+    "author_wall": 0.000783743,
+    "new_wall": 0.022077526999964903
+  },
+  {
+    "case": "official_10_5_2_42.csv",
+    "author_cpu_median": 0.057536,
+    "new_cpu_median": 0.0277192089999998,
+    "speedup": 2.0756725056620633,
+    "author_revenue": 5.573162609465801,
+    "new_revenue": 5.573162609465802,
+    "author_wall": 0.057528552,
+    "new_wall": 0.027957324999988487
+  },
+  {
+    "case": "official_20_5_2_42.csv",
+    "author_cpu_median": 0.433035,
+    "new_cpu_median": 0.0914398460000001,
+    "speedup": 4.735736322215586,
+    "author_revenue": 10.429590467165777,
+    "new_revenue": 10.429590467165777,
+    "author_wall": 0.434732443,
+    "new_wall": 0.10101244199995563
+  },
+  {
+    "case": "official_50_5_2_42.csv",
+    "author_cpu_median": 7.541597,
+    "new_cpu_median": 0.2947763519999995,
+    "speedup": 25.58413166060218,
+    "author_revenue": 26.81395096687687,
+    "new_revenue": 26.813950966876867,
+    "author_wall": 7.563593623,
+    "new_wall": 0.3516910949999783
+  },
+  {
+    "case": "official_50_5_2_619.csv",
+    "author_cpu_median": 4.731984,
+    "new_cpu_median": 0.3423610230000005,
+    "speedup": 13.821620108898884,
+    "author_revenue": 27.471719507819863,
+    "new_revenue": 27.471719507819863,
+    "author_wall": 4.890146296,
+    "new_wall": 0.39376553200008857
+  },
+  {
+    "case": "official_10_2_3_41.csv",
+    "author_cpu_median": 1.14155,
+    "new_cpu_median": 0.05814375300000041,
+    "speedup": 19.63323557734555,
+    "author_revenue": 4.740784677606276,
+    "new_revenue": 4.740784677606276,
+    "author_wall": 1.275810525,
+    "new_wall": 0.06541887000003044
+  },
+  {
+    "case": "official_20_2_3_42.csv",
+    "author_cpu_median": 11.352976,
+    "new_cpu_median": 0.1110548859999998,
+    "speedup": 102.22851428617037,
+    "author_revenue": 11.824815220832008,
+    "new_revenue": 11.824815220832008,
+    "author_wall": 11.561915504,
+    "new_wall": 0.12063327400005619
+  }
+]
